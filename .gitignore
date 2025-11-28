@@ -1,3 +1,1 @@
-The provided file change list shows only a single modified file named 'D-GMSR' with no file extension, which appears to be a source file or configuration file. Since there are no build artifacts, dependency directories, temporary files, or other items that should be ignored according to the rules, and the file appears to be a legitimate project file that should be tracked in version control, no additions to .gitignore are needed.
-
-(empty)
+D-GMSR
